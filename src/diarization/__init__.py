@@ -1,1 +1,1 @@
-"""Speaker diarization — who spoke when, speaker embedding and clustering."""
+"""Speaker diarization — voice activity detection, speaker embeddings, and clustering."""

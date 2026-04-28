@@ -1,1 +1,1 @@
-"""Audio feature extraction — mel spectrograms, MFCCs, and filterbank features."""
+"""Audio feature extraction — mel spectrograms, MFCCs, and data augmentation."""

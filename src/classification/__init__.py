@@ -1,1 +1,1 @@
-"""Audio event classification — environmental sounds, music genre, and speech emotion."""
+"""Audio classification — event detection, emotion recognition, and dataset utilities."""

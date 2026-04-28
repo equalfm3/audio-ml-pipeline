@@ -1,1 +1,1 @@
-"""Automatic speech recognition — CTC and attention-based sequence-to-sequence models."""
+"""Automatic speech recognition — CTC models, attention decoders, and beam search."""

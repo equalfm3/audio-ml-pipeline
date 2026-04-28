@@ -257,6 +257,12 @@ audio-ml-pipeline/
 │       ├── audio_classifier.py    # CNN-based audio event classifier
 │       ├── emotion.py             # Speech emotion recognition
 │       └── dataset.py             # Audio dataset loading and preprocessing
+├── configs/
+│   └── pipeline_config.yaml       # Default pipeline parameters
+├── notebooks/
+│   └── walkthrough.ipynb          # End-to-end pipeline demonstration
+├── data/
+│   └── README.md                  # Data format and usage instructions
 ├── requirements.txt
 ├── .gitignore
 └── README.md
